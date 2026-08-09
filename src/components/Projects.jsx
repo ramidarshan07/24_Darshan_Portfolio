@@ -27,6 +27,22 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
     },
     {
       id: 2,
+      title: "MyEventSetu",
+      subtitle: "Event Management SaaS",
+      icon: "🎉",
+      tags: ["React.js", "Node.js", "Express.js", "MongoDB", "SaaS"],
+      challenge:
+        "Event organizers faced challenges coordinating multiple vendor tasks, generating custom client quotations, and tracking payments across various platforms.",
+      solution:
+        "Developed a comprehensive SaaS platform featuring dedicated Admin and Vendor Panels, integrated employee management, dynamic quotation generation, and payment tracking modules.",
+      impact: [
+        "Built React.js frontend & Node.js/Express.js backend",
+        "Implemented dedicated Vendor and Admin Panels",
+        "Streamlined quotation generation & payment tracking",
+      ],
+    },
+    {
+      id: 3,
       title: "Interior Quotation System",
       subtitle: "Full-stack Interior Design Solution",
       icon: "🏠",
@@ -49,7 +65,7 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
       ],
     },
     {
-      id: 3,
+      id: 4,
       title: "Texspin Project Tracker",
       subtitle: "Enterprise Internal Project Management",
       icon: "📊",
@@ -71,7 +87,30 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
       ],
     },
     {
-      id: 4,
+      id: 5,
+      title: "Veloxia Interior",
+      subtitle: "Custom Full Stack Website",
+      icon: "🛋️",
+      tags: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "HTML5",
+        "CSS3",
+      ],
+      challenge:
+        "Interior design businesses needed a cohesive online presence that integrates showcase galleries, client account portals, and e-commerce functionalities.",
+      solution:
+        "Created a custom full-stack interior design website featuring a public showcase, dedicated Admin Panel, secure Customer Login, and custom e-commerce capabilities.",
+      impact: [
+        "Developed complete custom full-stack website",
+        "Implemented public site and Admin Panel",
+        "Integrated Customer Login & Accounts with e-commerce features",
+      ],
+    },
+    {
+      id: 6,
       title: "Wealth Management Suite",
       subtitle: "Personal Finance & Utility Tracker",
       icon: "💰",
@@ -87,7 +126,7 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
       ],
     },
     {
-      id: 5,
+      id: 7,
       title: "Modern Calculator",
       subtitle: "Interactive Calculation Tool",
       icon: "🔢",
@@ -103,7 +142,7 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
       ],
     },
     {
-      id: 6,
+      id: 8,
       title: "Recipe Finder",
       subtitle: "Digital Cookbook & Search Engine",
       icon: "🍔",
@@ -119,7 +158,7 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
       ],
     },
     {
-      id: 7,
+      id: 9,
       title: "NewsFlash",
       subtitle: "Real-time News Aggregator",
       icon: "📰",
@@ -133,6 +172,57 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
         "Responsive mobile-first UI",
         "User-friendly news categories",
       ],
+    },
+  ];
+
+  const websitesData = [
+    {
+      id: 1,
+      title: "Iflora Info",
+      icon: "🏢",
+      url: "https://iflorainfo.com",
+    },
+    {
+      id: 2,
+      title: "MyEventSetu",
+      icon: "🎉",
+      url: "https://myeventsetu.com",
+    },
+    {
+      id: 3,
+      title: "Sendzyy",
+      icon: "🚀",
+      url: "https://sendzyy.com",
+    },
+    {
+      id: 4,
+      title: "iFloriana",
+      icon: "🌸",
+      url: "https://ifloriana.com",
+    },
+    {
+      id: 5,
+      title: "Iflora Tap",
+      icon: "📱",
+      url: "https://ifloratap.com",
+    },
+    {
+      id: 6,
+      title: "Veloxia Interiors",
+      icon: "🛋️",
+      url: "https://veloxiainteriors.com",
+    },
+    {
+      id: 7,
+      title: "MVM Digitals",
+      icon: "💻",
+      url: "https://mvmdigitals.com",
+    },
+    {
+      id: 8,
+      title: "Aspire Tech Industries",
+      icon: "⚙️",
+      url: "https://aspiretechindustries.in",
     },
   ];
 
@@ -231,6 +321,37 @@ const Projects = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
                           </div>
                           <div className="project-card-subtitle">
                             {project.subtitle}
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div style={{ margin: "40px 0 20px 0", borderTop: "2px dashed var(--terminal-green)", paddingTop: "25px" }}>
+                    <div
+                      className="skills-title glitch-text"
+                      data-text="LIVE_websites"
+                    >
+                      LIVE_websites
+                    </div>
+                  </div>
+                  <div className="projects-grid-header">
+                    Click a website to open it in a new tab:
+                  </div>
+                  <div className="projects-grid">
+                    {websitesData.map((site) => (
+                      <div
+                        key={site.id}
+                        className="project-card"
+                        onClick={() => window.open(site.url, "_blank")}
+                      >
+                        <div className="project-card-icon">{site.icon}</div>
+                        <div className="project-card-info">
+                          <div className="project-card-title">
+                            {site.title}
+                          </div>
+                          <div className="project-card-subtitle">
+                            {site.url.replace("https://", "")}
                           </div>
                         </div>
                       </div>

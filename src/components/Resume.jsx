@@ -8,7 +8,7 @@ const Resume = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
   const nodeRef = useRef(null);
 
   const handleDownload = () => {
-    window.open("/DarshanRami_CV.pdf", "_blank");
+    window.open("/Darshan_Rami_Resume.pdf", "_blank");
   };
 
   return (
@@ -85,19 +85,27 @@ const Resume = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
 
               <div className="resume-intro-box">
                 <div className="resume-name">======= DARSHAN RAMI =======</div>
-                <div className="resume-role">Web Developer</div>
+                <div className="resume-role">MERN Developer</div>
                 <div className="resume-contact">
                   +91 99254 19677 • darshanrami.152@gmail.com • Ahmedabad
                 </div>
               </div>
 
               <div className="resume-section">
-                <div className="resume-section-title">ABOUT ME</div>
+                <div className="resume-section-title">PROFESSIONAL SUMMARY</div>
                 <p>
-                  I'm a passionate web developer with hands-on experience in
-                  WordPress, and frontend coding. I create user-friendly
-                  websites that are both visually appealing and optimized for
-                  search engines.
+                  MERN Stack Developer with 2+ years of professional experience
+                  in designing and developing responsive websites, SaaS
+                  applications, custom business management systems, and
+                  e-commerce platforms. Experienced in building full-stack
+                  applications using React.js, JavaScript, Node.js, Express.js,
+                  and MongoDB. Developed and maintained 9+ business and
+                  professional websites and multiple custom SaaS/full-stack
+                  applications. Hands-on experience with admin panels, staff
+                  panels, customer portals, multi-branch systems, appointment
+                  booking, billing, reporting, quotation generation, payment
+                  tracking, vendor management, e-commerce, WordPress, Shopify,
+                  AWS, and Hostinger.
                 </p>
               </div>
 
@@ -105,9 +113,9 @@ const Resume = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
                 <div className="resume-section-title">EXPERIENCE</div>
 
                 <div className="resume-entry">
-                  <div className="resume-date">[01 JUNE 2024 - PRESENT]</div>
+                  <div className="resume-date">[01 JULY 2024 - PRESENT]</div>
                   <div className="resume-company">
-                    Iflora Info Pvt Ltd - Web Developer
+                    Iflora Info Pvt Ltd - MERN Developer
                   </div>
                   <ul className="resume-entry-details">
                     <li>
@@ -142,17 +150,70 @@ const Resume = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
               </div>
 
               <div className="resume-section">
-                <div className="resume-section-title">PROJECTS</div>
+                <div className="resume-section-title">
+                  KEY FULL-STACK & SAAS PROJECTS
+                </div>
+
                 <div className="resume-entry">
                   <div className="resume-company">
-                    Salon Management Web Application
+                    Ifloriana - Salon & Spa Management SaaS
                   </div>
                   <div className="resume-entry-details">
-                    Technologies: React.js, HTML5, CSS3, JavaScript (ES6), REST
-                    APIs.
+                    Technologies: React.js, Node.js, Express.js, MongoDB
                     <br />
-                    Implemented features like user management, dynamic package
-                    control, and API-based data handling.
+                    Developed SaaS salon & spa management with appointment
+                    booking, billing, multi-branch support (Admin/Branch/Staff
+                    Panels), and REST APIs.
+                  </div>
+                </div>
+
+                <div className="resume-entry">
+                  <div className="resume-company">
+                    MyEventSetu - Event Management SaaS
+                  </div>
+                  <div className="resume-entry-details">
+                    Technologies: React.js, Node.js, Express.js, MongoDB
+                    <br />
+                    Built SaaS event management platform with employee
+                    management, quotation generation, payment tracking, and
+                    Vendor/Admin Panels.
+                  </div>
+                </div>
+
+                <div className="resume-entry">
+                  <div className="resume-company">
+                    Quotation Generation System - Radhe Interior
+                  </div>
+                  <div className="resume-entry-details">
+                    Technologies: React.js, Node.js, Express.js, MongoDB
+                    <br />
+                    Created custom quotation management software with dedicated
+                    Admin and Staff Panels.
+                  </div>
+                </div>
+
+                <div className="resume-entry">
+                  <div className="resume-company">
+                    Project Tracking System - Texspin
+                  </div>
+                  <div className="resume-entry-details">
+                    Technologies: Node.js, Express.js
+                    <br />
+                    Developed backend APIs and server-side business logic for a
+                    custom project tracking system.
+                  </div>
+                </div>
+
+                <div className="resume-entry">
+                  <div className="resume-company">
+                    Veloxia Interior - Custom Full Stack Website
+                  </div>
+                  <div className="resume-entry-details">
+                    Technologies: React.js, Node.js, Express.js, MongoDB, HTML,
+                    CSS
+                    <br />
+                    Developed custom full-stack interior design website
+                    featuring public site, Admin Panel, and Customer Accounts.
                   </div>
                 </div>
               </div>

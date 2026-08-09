@@ -78,7 +78,7 @@ const About = ({ onClose, onMinimize, zIndex, onFocus, initialPos }) => {
                 <div className="about-main-info">
                   <h2>Darshan Rami</h2>
                   <p>
-                    Full Stack Developer with 1.5+ years of experience at Iflora
+                    Full Stack Developer with 2+ years of experience at Iflora
                     Info Pvt. Ltd. Skilled in React.js, Node.js, and MongoDB
                     with hands-on experience in building scalable web
                     applications and deploying projects on AWS.
